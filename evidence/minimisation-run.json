@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "technical_payload_matches_expected": true,
+    "fixture_contact_and_note_canaries_absent": true,
+    "tainted_material_rejected": true
+  },
+  "model_api_calls": 0,
+  "final_candidate_payload": {
+    "document_kind": "pump_rfq",
+    "technical": {
+      "flow_m3_h": 12,
+      "pressure_bar": 6,
+      "material": "cast iron"
+    }
+  }
+}

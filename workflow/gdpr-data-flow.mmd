@@ -1,0 +1,11 @@
+flowchart TD
+    D["Client Google Drive quotation archive"] --> W["Nilaris capture and extraction"]
+    I["Reviewer account and edits"] --> R["Expert review and approval"]
+    W --> R
+    W -.->|"Proposed gate before inference"| G["Technical field allowlist"]
+    G -.-> M["Model API and output"]
+    M -.-> R
+    R --> P["PostgreSQL evidence and approved version"]
+    P -.-> E["Proposed field-only Excel handoff"]
+    W --> L["Operational log boundary"]
+    R --> L

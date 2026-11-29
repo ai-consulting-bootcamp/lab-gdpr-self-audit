@@ -1,0 +1,14 @@
+{
+  "document_kind": "pump_rfq",
+  "contacts": {
+    "name": "Fixture Person",
+    "email": "canary-contact@example.invalid",
+    "phone": "CANARY-PHONE"
+  },
+  "notes": "CANARY-FREE-TEXT. Contact details are provided for the synthetic quotation workflow.",
+  "technical": {
+    "flow_m3_h": 12,
+    "pressure_bar": 6,
+    "material": "cast iron"
+  }
+}
