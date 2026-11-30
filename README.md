@@ -1,7 +1,5 @@
 # Audit your own project — GDPR lens
 
-**Track:** Module 7 — GDPR · **When:** Week 7, Day 3 · **Status:** Required
-
 This repository contains everything you need for this lab.
 
 ## Files

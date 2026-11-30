@@ -6,9 +6,22 @@
 > request back into this repository. An AI reviewer will check your PR against `rubric.md` and
 > leave feedback directly on the PR. See `README.md` for the full workflow.
 
-In this lab, you apply GDPR analysis to your own Week 5 Project project. Not a fictional scenario — the system you actually built.
+In this lab, you apply GDPR analysis to your own Project 3. Not a fictional scenario — the system you actually built.
 
 GDPR audits on your own work are uncomfortable for a specific reason: you know the shortcuts you took. You remember the moment you decided "this is probably fine" and moved on. This lab asks you to revisit those moments with the regulatory framework in hand.
+
+## Core path
+
+1. Complete **CFU checkpoints**.
+2. Complete **1. Recognize**.
+3. Complete **2. Apply**.
+4. Complete **3. Integrate**.
+5. Complete **Core**.
+6. Complete **Phase 1: Personal data inventory**.
+7. Complete **Phase 2: Role map**.
+8. Complete **Phase 3: Lawful basis assessment**.
+
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must do the work, run the checks, and explain your own result.
 
 ## Lesson alignment
 
@@ -29,7 +42,7 @@ GDPR audits on your own work are uncomfortable for a specific reason: you know t
 
 ## Kick-off
 
-Pull up your Week 5 Project project. Before any analysis, you need a precise description of what personal data your system processes — because GDPR analysis begins with data, not with the system.
+Pull up your Project 3. Before any analysis, you need a precise description of what personal data your system processes — because GDPR analysis begins with data, not with the system.
 
 Write a **data processing brief**: a one-page description of the data flows in your system, written as if handing it to a Data Protection Officer who has never seen the project.
 
@@ -172,3 +185,50 @@ Take the highest-risk processing activity in your system and build a mini **data
 | Incident response: breach detection and 72-hour notification process is documented | | |
 
 For any Fail or Unknown, describe what would need to change. Keep this to half a page.
+
+---
+
+## Submission Guidelines
+
+Submit one `lab_proof.md` with the code or workflow export, one run or query with its input, the evidence it produced, the final output, and one failure or limitation you hit.
+
+- Make `lab_proof.md` the entry point for the reviewer.
+- Keep supporting files next to it and link them from `lab_proof.md`.
+
+## Progressive tips and templates
+
+Use this section after you try the core path.
+
+### Tip 1: Complete one checkpoint
+
+Finish one task and record its evidence before you start the next task.
+
+### Tip 2: Open only the help for the current task
+
+If the lab contains a collapsed code block, open the block for the current step. The block is a partial template. It is not the complete solution.
+
+### Tip 3: Ask for one missing piece
+
+If you are stuck, state the task, the result you expected, the result you observed, and the smallest check you tried.
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.
